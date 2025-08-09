@@ -1,0 +1,5 @@
+0 Bakirkhan
+1 rk Adii
+2 TREE
+3 ANIMAL
+4 CARS
